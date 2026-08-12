@@ -1,0 +1,10 @@
+<?php
+$voornaam = readline ("geef je voornaam");
+$achternaam = readline ("geef je achternaam");
+$geboortejaar = readline ("geef je geboortejaar");
+$naam = $voornaam . " " . $achternaam;
+
+echo "mijn naam is: ".$naam . "\nen ik ben geboren in: $geboortejaar";
+
+
+?>
